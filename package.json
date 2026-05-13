@@ -1,0 +1,20 @@
+{
+  "name": "@lumjs/web-workers",
+  "version": "1.0.0-alpha.1",
+  "type": "module",
+  "exports":
+  {
+    ".": "./lib/default.js",
+    "./common": "./lib/common.js",
+    "./service": "./lib/service/index.js",
+    "./window": "./lib/window/index.js",
+    "./worker": "./lib/worker/index.js",
+    "./package.json": "./package.json"
+  },
+  "repository":
+  {
+    "type": "git",
+    "url": "https://github.com/supernovus/lum.web-workers.js.git"
+  },
+  "license": "MIT"
+}
